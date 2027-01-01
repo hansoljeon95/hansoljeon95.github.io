@@ -11,7 +11,7 @@ fullview: true
 # Papers
 English papers are marked with asterisk (\*).
 - Jeon, Hansol (2026), D'o Dansbeau's Phyengyang-Dialect Booklets: A Linguistic Study. *The Chin-Tan Hakpo* 147. (*forthcoming*)
-- Jeon, Hansol (2026), A Hypothesis on the Formation of Middle Korean Causative Suffixes *-i-* and *-wo-*. *Journal of Korean Linguistics* 120. (*forthcoming*)
+- Jeon, Hansol (2026), A Hypothesis on the Formation of Middle Korean Causative Suffixes *-i-* and *-wo-*. *Journal of Korean Linguistics* 120, 331-364.
 - [Jeon, Hansol (2024), On *tayngki* ‘Korean ribbon’, *taynim* ‘men's hanbok pants suspender’ and the Reconstruction of \*tan- 'to (be) tie(d), to (be) fasten(ed). *Korean Historical Linguistics* 38, 139-167.](http://www.gugeosa.or.kr/html/sub0201.html?pageNm=article&journal=1&code=446187&issue=33917&Page=1&year=2024)
 - [Jeon, Hansol (2023), On 噴 ‘blue’ and 則卜論 ‘tiger in Chinesde zodiac’ in Cosen Kwan Yek.e (朝鮮館譯語). *Kugyol Studies* 51, 283-309.](http://journal.kstudy.com/service-journal/view.asp?code=Y2xpZW50S2V5JTNEMjEwMCUyNlBkZk9LJTNEVHJ1ZSUyNnNvcnRUeXBlJTNEMCUyNmxhbmdUeXBlJTNES09SJTI2ZGVmYXVsdFB1YmtleSUzRA==&clientKey=2100&curPage=1&pageScale=10&searchType=1&totCate=&totText=&pubKey=10007&pubYear=2023&pubVN=51@0&detailKEYN=4039242)
 

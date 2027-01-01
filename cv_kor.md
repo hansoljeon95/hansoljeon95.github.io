@@ -10,7 +10,7 @@ fullview: true
 
 # 논문
 - 전한솔 (2026), 도덩보 著 평양 지역어 자료의 연구. 震檀學報 147. (게재 예정)
-- 전한솔 (2026), 중세 한국어 사동 접미사 ‘-이-, -오-’의 형성에 관한 가설. 國語學 120. (게재 예정)
+- 전한솔 (2026), 중세 한국어 사동 접미사 ‘-이-, -오-’의 형성에 관한 가설. 國語學 120, 331-364.
 - [전한솔 (2024), ‘댕기, 대님’의 어휘사와 용언 ‘*단- [束, 固定]’의 재구. 국어사연구 38, 139-167.](http://www.gugeosa.or.kr/html/sub0201.html?pageNm=article&journal=1&code=446187&issue=33917&Page=1&year=2024)
 - [전한솔 (2023), 조선관역어의 ‘噴 [靑]’과 ‘則卜論 [寅]’에 대하여. 口訣硏究 51, 283-309.](http://journal.kstudy.com/service-journal/view.asp?code=Y2xpZW50S2V5JTNEMjEwMCUyNlBkZk9LJTNEVHJ1ZSUyNnNvcnRUeXBlJTNEMCUyNmxhbmdUeXBlJTNES09SJTI2ZGVmYXVsdFB1YmtleSUzRA==&clientKey=2100&curPage=1&pageScale=10&searchType=1&totCate=&totText=&pubKey=10007&pubYear=2023&pubVN=51@0&detailKEYN=4039242)
 
